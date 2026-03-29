@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.utsavmehta.command-center</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/utsavmehta/PersonalProjects/command-center/bin/start-command-center.sh</string>
+  </array>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/utsavmehta/.bun/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PORT</key>
+    <string>3211</string>
+  </dict>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/utsavmehta/PersonalProjects/command-center</string>
+
+  <key>StandardOutPath</key>
+  <string>/Users/utsavmehta/PersonalProjects/command-center/logs/command-center.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/utsavmehta/PersonalProjects/command-center/logs/command-center-error.log</string>
+</dict>
+</plist>
